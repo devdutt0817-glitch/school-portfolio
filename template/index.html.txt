@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ name }} - Journey (8th to 12th)</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f9; color: #333; margin: 0; padding: 20px; }
+        .container { max-width: 700px; margin: auto; }
+        h1 { text-align: center; color: #1e293b; }
+        .card { background: #fff; padding: 20px; margin: 15px 0; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); border-left: 5px solid #2563eb; }
+        .card h2 { margin: 0 0 8px; color: #2563eb; font-size: 20px; }
+        .card h3 { margin: 0 0 6px; font-size: 16px; color: #0f172a; }
+        .card p { margin: 0; color: #475569; line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ name }} — Class 8th to 12th Journey</h1>
+        {% for item in milestones %}
+        <div class="card">
+            <h2>{{ item.class }}</h2>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.desc }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
