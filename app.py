@@ -1,6 +1,6 @@
 from flask import Flask, render_template
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='template')
 
 # Apna Class 8 se 12 tak ka data yahan edit kar sakte ho
 milestones = [
